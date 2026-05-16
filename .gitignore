@@ -1,0 +1,36 @@
+# Wails build output
+build/
+*.exe
+*.dll
+
+# Frontend build output
+frontend/dist/
+frontend/.vite/
+
+# Node.js dependencies
+frontend/node_modules/
+
+*-lock.json
+*.md5
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Go
+go.sum
